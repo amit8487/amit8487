@@ -1,8 +1,8 @@
-name: Update GitHub Stats Card
+name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,140 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate stats card
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 - <<'PY'
-          import html
-          import json
-          import os
-          import sys
-          import urllib.request
-          from collections import Counter
-          from datetime import datetime, timezone
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
-          API = os.environ.get("GITHUB_API_URL", "https://api.github.com").rstrip("/")
-          USER = os.environ.get("GITHUB_REPOSITORY_OWNER") or "amit8487"
-          TOKEN = os.environ.get("GITHUB_TOKEN", "")
-
-
-          def get(path):
-              req = urllib.request.Request(
-                  API + path,
-                  headers={"Accept": "application/vnd.github+json", "User-Agent": "profile-stats-card"},
-              )
-              if TOKEN:
-                  req.add_header("Authorization", "Bearer " + TOKEN)
-              with urllib.request.urlopen(req, timeout=30) as resp:
-                  return json.load(resp)
-
-
-          def esc(s):
-              return html.escape(str(s), quote=True)
-
-
-          def trunc(s, n):
-              s = str(s)
-              return s if len(s) <= n else s[: n - 1] + "…"
-
-
-          user = get("/users/" + USER)
-          repos = get("/users/" + USER + "/repos?per_page=100&type=owner&sort=pushed")
-          own = [r for r in repos if not r.get("fork") and r["name"].lower() != USER.lower()]
-
-          langs = Counter(r["language"] for r in own if r.get("language"))
-          top = langs.most_common(5)
-          total = sum(langs.values()) or 1
-          stars = sum(r.get("stargazers_count", 0) for r in own)
-          recent = sorted(own, key=lambda r: r.get("pushed_at") or "", reverse=True)[:3]
-          now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-
-          shades = ["#a78bfa", "#8f7cf5", "#7c6cf0", "#6d5bd0", "#5b4fb0"]
-          TRACK_X, TRACK_W = 140, 190
-          DUR = 8
-
-          out = []
-
-          # left panel: top languages
-          out.append('<text class="mono lab" x="30" y="86">TOP LANGUAGES</text>')
-          if top:
-              biggest = top[0][1]
-              for i, (name, count) in enumerate(top):
-                  y = 112 + i * 30
-                  w = max(8, round(TRACK_W * count / biggest))
-                  pct = round(100 * count / total)
-                  out.append(f'<text class="mono rowt" x="30" y="{y + 4}">{esc(trunc(name, 12))}</text>')
-                  out.append(f'<rect x="{TRACK_X}" y="{y - 6}" width="{TRACK_W}" height="10" rx="5" fill="#24243e"/>')
-                  out.append(
-                      f'<rect x="{TRACK_X}" y="{y - 6}" width="0" height="10" rx="5" fill="{shades[i]}">'
-                      f'<animate attributeName="width" values="0;{w};{w};0" keyTimes="0;0.15;0.92;1" '
-                      f'dur="{DUR}s" begin="{i * 0.15:.2f}s" repeatCount="indefinite"/></rect>'
-                  )
-                  out.append(f'<text class="mono pct" x="{TRACK_X + TRACK_W + 14}" y="{y + 4}">{pct}%</text>')
-          else:
-              out.append('<text class="mono rowt" x="30" y="116">no public repos with a language yet</text>')
-
-          # right panel: stat tiles
-          tiles = [
-              (user.get("public_repos", len(own)), "repos"),
-              (stars, "stars"),
-              (user.get("followers", 0), "followers"),
-          ]
-          for i, (num, label) in enumerate(tiles):
-              x = 440 + i * 122
-              out.append(f'<rect x="{x}" y="68" width="106" height="66" rx="10" fill="#1a1740" stroke="#302b63" stroke-width="1.5"/>')
-              out.append(f'<text class="sans big" x="{x + 53}" y="104" text-anchor="middle">{esc(num)}</text>')
-              out.append(f'<text class="mono sm" x="{x + 53}" y="123" text-anchor="middle">{label}</text>')
-
-          # right panel: recently updated
-          out.append('<text class="mono lab" x="440" y="166">RECENTLY UPDATED</text>')
-          for i, r in enumerate(recent):
-              y = 192 + i * 26
-              cls = ' class="live"' if i == 0 else ""
-              out.append(f'<circle{cls} cx="446" cy="{y - 4}" r="3.5" fill="#a78bfa"/>')
-              out.append(f'<text class="mono rowt" x="460" y="{y}">{esc(trunc(r["name"], 22))}</text>')
-              lang = r.get("language") or ""
-              if lang:
-                  out.append(f'<text class="mono sm" x="790" y="{y}" text-anchor="end">{esc(trunc(lang, 12))}</text>')
-
-          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-label="GitHub snapshot for {esc(USER)}: top languages, repository, star and follower counts, recently updated repositories">
-            <title>GitHub snapshot: {esc(USER)}</title>
-            <defs>
-              <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f0c29"/><stop offset="0.55" stop-color="#1a1740"/><stop offset="1" stop-color="#24243e"/></linearGradient>
-            </defs>
-            <style>
-              .mono{{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}}
-              .sans{{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}}
-              .eb{{fill:#a78bfa;font-size:13px;letter-spacing:3px;font-weight:700}}
-              .lab{{fill:#8b89ad;font-size:12px;letter-spacing:2px}}
-              .rowt{{fill:#ede9fe;font-size:14px}}
-              .pct{{fill:#c4b5fd;font-size:13px}}
-              .big{{fill:#ffffff;font-size:28px;font-weight:800}}
-              .sm{{fill:#9d9bbd;font-size:12px}}
-              .user{{fill:#c4b5fd;font-size:13px}}
-              .foot{{fill:#6b6a8f;font-size:11px}}
-              .live{{animation:blink 1.6s steps(1,end) infinite}}
-              @keyframes blink{{0%{{opacity:1}}50%{{opacity:.25}}100%{{opacity:1}}}}
-            </style>
-            <rect x="1" y="1" width="818" height="298" rx="14" fill="url(#bg)" stroke="#302b63" stroke-width="1.5"/>
-            <circle class="live" cx="38" cy="45" r="4" fill="#a78bfa"/>
-            <text class="mono eb" x="52" y="50">GITHUB SNAPSHOT</text>
-            <text class="mono user" x="790" y="50" text-anchor="end">@{esc(USER)}</text>
-            <path d="M30 262 H790" stroke="#302b63" stroke-width="1.5"/>
-            {chr(10).join("  " + line for line in out)}
-            <text class="mono foot" x="30" y="284">auto-generated by GitHub Actions · updated {esc(now)}</text>
-          </svg>
-          '''
-
-          os.makedirs("dist", exist_ok=True)
-          with open("dist/github-stats.svg", "w", encoding="utf-8") as f:
-              f.write(svg)
-          print("wrote dist/github-stats.svg", len(svg), "bytes;", len(own), "repos;", top)
-          PY
-
-      - name: Publish to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist

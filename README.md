@@ -32,8 +32,7 @@ I'm a 3rd year CSE student at RJIT Gwalior who genuinely enjoys building on the 
 | [**ShareLabs**](https://github.com/amit8487/ShareLabs) | Secure temporary file sharing | `FastAPI` `Redis` `SQLModel` `React` `Vite` |
 | [**X Post Bot**](https://github.com/amit8487/X-Post-bot) | Scheduled content ingestion and publishing | `Python` `Tweepy` `JokeAPI` |
 
-Check out my live <a href="https://amitportfolio84.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Portfolio</strong></a>
- (React, GSAP, Three.js) — the source is also on my profile.
+Check out my live [**Portfolio**](https://amitportfolio84.vercel.app/) (React, GSAP, Three.js) — the source is also on my profile.
 
 ---
 

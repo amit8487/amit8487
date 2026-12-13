@@ -1,16 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Hey%2C%20I'm%20Amit%20%F0%9F%91%8B&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Backend%20Dev%20%7C%20Problem%20Solver%20%7C%20Open%20Source%20Enthusiast&descAlignY=58&descSize=18&descColor=a78bfa" />
+<img src="./assets/banner.svg" alt="Amit Kumar: Backend Dev, Problem Solver, Open Source Enthusiast" width="100%" />
 
-</div>
-
----
-
-<div align="center">
-
-```
-🎓 B.Tech CSE @ RJIT (2024–2028)  |  📍 India  |  🔭 Targeting GSoC 2027
-```
+![Python](https://img.shields.io/badge/python-0f0c29?style=flat-square&logo=python&logoColor=a78bfa)
+![FastAPI](https://img.shields.io/badge/fastapi-0f0c29?style=flat-square&logo=fastapi&logoColor=a78bfa)
+![PostgreSQL](https://img.shields.io/badge/postgresql-0f0c29?style=flat-square&logo=postgresql&logoColor=a78bfa)
+![Redis](https://img.shields.io/badge/redis-0f0c29?style=flat-square&logo=redis&logoColor=a78bfa)
+![C++](https://img.shields.io/badge/c++-0f0c29?style=flat-square&logo=cplusplus&logoColor=a78bfa)
+![Docker](https://img.shields.io/badge/docker-0f0c29?style=flat-square&logo=docker&logoColor=a78bfa)
 
 </div>
 
@@ -18,10 +15,24 @@
 
 ## 🧑‍💻 About Me
 
-I'm a 2nd year CSE student who genuinely enjoys building things on the backend — clean APIs, solid database design, and systems that actually work under pressure. I spend my mornings grinding LeetCode in C++ and my evenings writing Python that talks to databases.
+I'm a 3rd year CSE student at RJIT Gwalior who genuinely enjoys building on the backend: clean APIs, solid database design, and systems that hold up under pressure. Mornings go to LeetCode in C++, evenings go to Python that talks to databases.
 
-- 🔨 Currently deep in **FastAPI + PostgreSQL** — building real projects, not tutorials
-- 🧩 **255+ LeetCode problems** solved | Chasing that 1600+ contest rating
+<br />
+
+<img src="./assets/terminal.svg" alt="Animated terminal: whoami, stack, projects, goals" width="680" />
+
+<br />
+
+---
+
+## 🚀 Things I've Built
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [**ShareLabs**](https://github.com/amit8487/ShareLabs) | Secure temporary file sharing | `FastAPI` `Redis` `SQLModel` `React` `Vite` |
+| [**X Post Bot**](https://github.com/amit8487/X-Post-bot) | Scheduled content ingestion and publishing | `Python` `Tweepy` `JokeAPI` |
+
+Check out my live [**Portfolio**](https://amitportfolio84.vercel.app/) (React, GSAP, Three.js) — the source is also on my profile.
 
 ---
 
@@ -60,50 +71,29 @@ I'm a 2nd year CSE student who genuinely enjoys building things on the backend �
 
 </div>
 
-<!-- ---
+---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=amit8487&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amit8487&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-
-</div>
+## 🐍 Contribution Snake
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=amit8487&theme=tokyonight&hide_border=true&background=0d1117)](https://git.io/streak-stats)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake-dark.svg" />
+</picture>
+
+<!-- <p><a href=".github/workflows/snake.yml">View the Generate Snake workflow</a></p> -->
 
 </div>
 
---- -->
-<!--
-## 🚀 What I'm Currently Building
-
-```python
-class Amit:
-    def __init__(self):
-        self.role        = "Backend Developer"
-        self.stack       = ["FastAPI", "PostgreSQL", "Redis", "SQLModel"]
-        self.dsa_lang    = "C++"
-        self.currently   = "Building a backend project + grinding Trees on LeetCode"
-        self.goal_2027   = "GSoC Contributor"
-
-    def say_hi(self):
-        print("Thanks for visiting! Let's connect and build something cool. 🚀")
-
-me = Amit()
-me.say_hi()
-```
-
---- -->
+---
 
 ## 🤝 Connect With Me
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=plastic&logo=vercel&logoColor=white)](https://amitportfolio84.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white)](https://linkedin.com/in/amit1608)
 [![X](https://img.shields.io/badge/X-000000?style=plastic&logo=x&logoColor=white)](https://x.com/amitpal012)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=plastic&logo=gmail&logoColor=white)](mailto:amitpal8487@gmail.com)

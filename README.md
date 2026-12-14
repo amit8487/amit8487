@@ -19,7 +19,11 @@ I'm a 3rd year CSE student at RJIT Gwalior who genuinely enjoys building on the 
 
 <br />
 
-<img src="./assets/terminal.svg" alt="Animated terminal: whoami, stack, projects, goals" width="680" />
+<div align="center">
+
+<img src="./assets/terminal.svg" alt="Profile Scan animated terminal: avatar visual map, whoami, stack, projects, goals" width="100%" />
+
+</div>
 
 <br />
 
@@ -73,17 +77,11 @@ Check out my live [**Portfolio**](https://amitportfolio84.vercel.app/) (React, G
 
 ---
 
-## 🐍 Contribution Snake
+## 🏙️ Contribution City
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/amit8487/amit8487/output/github-snake-dark.svg" />
-</picture>
-
-<!-- <p><a href=".github/workflows/snake.yml">View the Generate Snake workflow</a></p> -->
+<img src="./assets/contribution-city.svg" alt="Contribution City" width="100%" />
 
 </div>
 

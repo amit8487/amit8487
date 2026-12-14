@@ -31,7 +31,7 @@ jobs:
 
       - name: Generate Profile SVGs
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/generate_about_terminal.py
           python scripts/generate_city.py

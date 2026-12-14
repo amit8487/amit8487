@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="3D Isometric Contribution City for @amit8487: 92 contributions in the last year">
-  <title>@amit8487 — Contribution City (92 contributions in the last year)</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="3D Isometric Contribution City for @amit8487: 93 contributions in the last year">
+  <title>@amit8487 — Contribution City (93 contributions in the last year)</title>
   <defs>
     <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b0c22"/>
@@ -45,14 +45,14 @@
     </g>
     <polygon points="1029,126.1 1038.2,131 1029,135.9 1019.8,131" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
     <g>
-      <polygon points="1042.8,131 1052,135.9 1052,135.9 1042.8,131" fill="#476bf0" stroke="#476bf0" stroke-width="0.4" stroke-linejoin="round">
-        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2815;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,65.5 1052,70.4 1052,135.9 1042.8,131;1042.8,65.5 1052,70.4 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131"/>
+      <polygon points="1042.8,131 1052,135.9 1052,135.9 1042.8,131" fill="#558af5" stroke="#558af5" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2847;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,58.1 1052,63 1052,135.9 1042.8,131;1042.8,58.1 1052,63 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131;1042.8,131 1052,135.9 1052,135.9 1042.8,131"/>
       </polygon>
-      <polygon points="1052,135.9 1061.2,131 1061.2,131 1052,135.9" fill="#2a3495" stroke="#2a3495" stroke-width="0.4" stroke-linejoin="round">
-        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2815;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,70.4 1061.2,65.5 1061.2,131 1052,135.9;1052,70.4 1061.2,65.5 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9"/>
+      <polygon points="1052,135.9 1061.2,131 1061.2,131 1052,135.9" fill="#31329d" stroke="#31329d" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2847;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,63 1061.2,58.1 1061.2,131 1052,135.9;1052,63 1061.2,58.1 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9;1052,135.9 1061.2,131 1061.2,131 1052,135.9"/>
       </polygon>
-      <polygon points="1052,126.1 1061.2,131 1052,135.9 1042.8,131" fill="#68aafa" stroke="#68aafa" stroke-width="0.4" stroke-linejoin="round">
-        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2815;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,60.6 1061.2,65.5 1052,70.4 1042.8,65.5;1052,60.6 1061.2,65.5 1052,70.4 1042.8,65.5;1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,126.1 1061.2,131 1052,135.9 1042.8,131"/>
+      <polygon points="1052,126.1 1061.2,131 1052,135.9 1042.8,131" fill="#7fb8fc" stroke="#7fb8fc" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1614;0.2847;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,53.2 1061.2,58.1 1052,63 1042.8,58.1;1052,53.2 1061.2,58.1 1052,63 1042.8,58.1;1052,126.1 1061.2,131 1052,135.9 1042.8,131;1052,126.1 1061.2,131 1052,135.9 1042.8,131"/>
       </polygon>
     </g>
     <polygon points="1017.5,132.2 1026.7,137.1 1017.5,142 1008.3,137.1" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
@@ -759,7 +759,7 @@
   </g>
   <g class="sans">
     <text x="56" y="88" font-size="13" font-weight="700" letter-spacing="3.2" fill="#60a5fa" fill-opacity="0.82">CONTRIBUTION CITY</text>
-    <text x="56" y="172" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">92</text>
+    <text x="56" y="172" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">93</text>
     <text x="58" y="204" font-size="16" font-weight="500" fill="#93c5fd" fill-opacity="0.82">contributions in the last year</text>
     <rect x="58" y="230" width="44" height="2.5" rx="1.25" fill="#3b82f6" fill-opacity="0.75"/>
     <text x="58" y="272" font-size="16"><tspan font-weight="700" fill="#f8fafc">36</tspan><tspan fill="#94a3b8"> active days</tspan></text>

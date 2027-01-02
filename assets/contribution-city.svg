@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="3D Isometric Contribution City for @amit8487: 184 contributions in the last year">
-  <title>@amit8487 — Contribution City (184 contributions in the last year)</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="3D Isometric Contribution City for @amit8487: 187 contributions in the last year">
+  <title>@amit8487 — Contribution City (187 contributions in the last year)</title>
   <defs>
     <linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b0c22"/>
@@ -169,7 +169,17 @@
     </g>
     <polygon points="1063.5,156.6 1072.7,161.5 1063.5,166.4 1054.3,161.5" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
     <polygon points="1086.5,156.6 1095.7,161.5 1086.5,166.4 1077.3,161.5" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
-    <polygon points="1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
+    <g>
+      <polygon points="1100.3,161.5 1109.5,166.4 1109.5,166.4 1100.3,161.5" fill="#2159e2" stroke="#2159e2" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1789;0.2800;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1100.3,161.5 1109.5,166.4 1109.5,166.4 1100.3,161.5;1100.3,161.5 1109.5,166.4 1109.5,166.4 1100.3,161.5;1100.3,139.8 1109.5,144.7 1109.5,166.4 1100.3,161.5;1100.3,139.8 1109.5,144.7 1109.5,166.4 1100.3,161.5;1100.3,161.5 1109.5,166.4 1109.5,166.4 1100.3,161.5;1100.3,161.5 1109.5,166.4 1109.5,166.4 1100.3,161.5"/>
+      </polygon>
+      <polygon points="1109.5,166.4 1118.7,161.5 1118.7,161.5 1109.5,166.4" fill="#1b3070" stroke="#1b3070" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1789;0.2800;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1109.5,166.4 1118.7,161.5 1118.7,161.5 1109.5,166.4;1109.5,166.4 1118.7,161.5 1118.7,161.5 1109.5,166.4;1109.5,144.7 1118.7,139.8 1118.7,161.5 1109.5,166.4;1109.5,144.7 1118.7,139.8 1118.7,161.5 1109.5,166.4;1109.5,166.4 1118.7,161.5 1118.7,161.5 1109.5,166.4;1109.5,166.4 1118.7,161.5 1118.7,161.5 1109.5,166.4"/>
+      </polygon>
+      <polygon points="1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5" fill="#3173f1" stroke="#3173f1" stroke-width="0.4" stroke-linejoin="round">
+        <animate attributeName="points" dur="9.5s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.1789;0.2800;0.8000;0.9158;1" keySplines="0 0 1 1; 0.22 1 0.36 1; 0 0 1 1; 0.65 0 0.35 1; 0 0 1 1" values="1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5;1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5;1109.5,135 1118.7,139.8 1109.5,144.7 1100.3,139.8;1109.5,135 1118.7,139.8 1109.5,144.7 1100.3,139.8;1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5;1109.5,156.6 1118.7,161.5 1109.5,166.4 1100.3,161.5"/>
+      </polygon>
+    </g>
     <polygon points="960,162.7 969.2,167.6 960,172.5 950.8,167.6" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
     <polygon points="983,162.7 992.2,167.6 983,172.5 973.8,167.6" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
     <polygon points="1006,162.7 1015.2,167.6 1006,172.5 996.8,167.6" fill="#1a1d42" stroke="#131633" stroke-width="0.5" stroke-linejoin="round"/>
@@ -869,10 +879,10 @@
   </g>
   <g class="sans">
     <text x="56" y="88" font-size="13" font-weight="700" letter-spacing="3.2" fill="#60a5fa" fill-opacity="0.82">CONTRIBUTION CITY</text>
-    <text x="56" y="172" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">184</text>
+    <text x="56" y="172" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">187</text>
     <text x="58" y="204" font-size="16" font-weight="500" fill="#93c5fd" fill-opacity="0.82">contributions in the last year</text>
     <rect x="58" y="230" width="44" height="2.5" rx="1.25" fill="#3b82f6" fill-opacity="0.75"/>
-    <text x="58" y="272" font-size="16"><tspan font-weight="700" fill="#f8fafc">47</tspan><tspan fill="#94a3b8"> active days</tspan></text>
+    <text x="58" y="272" font-size="16"><tspan font-weight="700" fill="#f8fafc">48</tspan><tspan fill="#94a3b8"> active days</tspan></text>
     <text x="58" y="302" font-size="16"><tspan fill="#94a3b8">Busiest day: </tspan><tspan font-weight="700" fill="#f8fafc">34</tspan></text>
     <text x="58" y="466" font-size="14" font-weight="600" letter-spacing="0.4" fill="#94a3b8" fill-opacity="0.72">@amit8487</text>
   </g>
